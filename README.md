@@ -3,14 +3,14 @@
 ![](https://img.shields.io/badge/Python-7_years-informational?style=flat&logo=python&logoColor=white&color=6eb5ff)
 ![](https://img.shields.io/badge/SQL-7_years-informational?style=flat&logo=ansi&logoColor=white&color=6eb5ff)
 ![](https://img.shields.io/badge/Shell-6_years-informational?style=flat&logo=gnu-bash&logoColor=white&color=6eb5ff)
-![](https://img.shields.io/badge/JavaScript-3_years-informational?style=flat&logo=javascript&logoColor=white&color=6eb5ff)
+![](https://img.shields.io/badge/JavaScript-4_years-informational?style=flat&logo=javascript&logoColor=white&color=6eb5ff)
 ![](https://img.shields.io/badge/dbt-1_year-informational?style=flat&logo=dbt&logoColor=white&color=6eb5ff)
 ![](https://img.shields.io/badge/C++-1_year-informational?style=flat&logo=cplusplus&logoColor=white&color=6eb5ff)
 
-![](https://img.shields.io/badge/Spark-5_years-informational?style=flat&logo=apachespark&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/HDFS-5_years-informational?style=flat&logo=apachehadoop&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Spark-6_years-informational?style=flat&logo=apachespark&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/HDFS-6_years-informational?style=flat&logo=apachehadoop&logoColor=white&color=2bbc8a)
 
-![](https://img.shields.io/badge/AWS-4_years-informational?style=flat&logo=googlecloud&logoColor=white&color=f6ac5a)
+![](https://img.shields.io/badge/AWS-5_years-informational?style=flat&logo=googlecloud&logoColor=white&color=f6ac5a)
 ![](https://img.shields.io/badge/GCP-2_years-informational?style=flat&logo=googlecloud&logoColor=white&color=f6ac5a)
 ![](https://img.shields.io/badge/Proxmox-4_years-informational?style=flat&logo=proxmox&logoColor=white&color=f6ac5a)
 
