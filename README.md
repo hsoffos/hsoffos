@@ -14,8 +14,6 @@
 ![](https://img.shields.io/badge/GCP-2_years-informational?style=flat&logo=googlecloud&logoColor=white&color=f6ac5a)
 ![](https://img.shields.io/badge/Proxmox-4_years-informational?style=flat&logo=proxmox&logoColor=white&color=f6ac5a)
 
-
-
 ## About me
 <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20px" height="20px" /> 
   Hi, I’m Hunter Soffos! 
@@ -36,24 +34,24 @@
 
 ### Some fully automated, agentic products I've built
 
-  - Customer Complaints Analysis, Routing, and Handling
+  - Customer Complaints Analysis, Routing, and Handling (Wells Fargo)
     - Significant reduction in workforce requirement
     - Improved regulatory standing
 
-  - Insurance Analysis
+  - Insurance Analysis (Startup)
     - Reliable, customizable, high-speed analysis of insurance documentation.
 
-  - Slack chatbots
+  - Slack chatbots (CapitalOne)
     - Quickly search / distill documentation based on user questioning
 
 
 ### I'm currently working at:
-    Warner Bros Discovery
+    Skydance
 
-    Note: This account is not affiliated with Warner Bros Discovery
+    Note: This account is not affiliated with Skydance
 
 ### I’m interested in collaborating on:
-    Algorithmic Stock, Commodities, ForEx, and Futures Trading.
+    Algorithmic Stock, Commodities, ForEx, and Futures Trading. I'm also intrigued by autonomous edge-based online gambling (primarily Poker) and generating alpha from prediction markets as emerging financial instrumentation.
 
 ### I'm currently focused on:
       - High frequency securities trading
@@ -65,6 +63,7 @@
 #### &emsp;&emsp;MBA   &nbsp;&nbsp;&nbsp;- Master of Business Administration: Data Analytics and BI Management
 #### &emsp;&emsp;BSME  &nbsp;- Bachelor of Science in Mechanical Engineering
 #### &emsp;&ensp;&emsp;GCP  &nbsp;- Professional Data Engineer 
+#### &emsp;&ensp;&emsp;AWS  &nbsp;- Solutions Architect
 #### &emsp;&ensp;&emsp;PMP  &nbsp;- Project Management Professional
 #### &emsp;&ensp;&emsp;CSM  &nbsp;- Certified Scrum Master 
 
